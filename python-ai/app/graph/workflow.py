@@ -5,11 +5,12 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.messages import HumanMessage, SystemMessage 
 from langchain_core.runnables import RunnableConfig
 from langgraph.graph import StateGraph, END
-
+from dotenv import load_dotenv
 from app.config.settings import settings
 from app.services import vector_store
 from app.utils.text import parse_question_list, collapse_whitespace
 
+load_dotenv()
 logger = logging.getLogger("langgraph_workflow")
 
 ANSWER_SYSTEM_PROMPT = (

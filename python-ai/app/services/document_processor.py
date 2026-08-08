@@ -7,7 +7,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langsmith import traceable
 from app.config.settings import settings
 from app.services import vector_store
-
+from dotenv import load_dotenv
+load_dotenv()
 logger = logging.getLogger("document_processor")
 
 

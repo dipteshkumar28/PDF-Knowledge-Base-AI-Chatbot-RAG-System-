@@ -10,7 +10,8 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_core.documents import Document
 from langsmith import traceable
 from app.config.settings import settings
-
+from dotenv import load_dotenv
+load_dotenv()
 logger = logging.getLogger("vector_store")
 
 _INDEX_DIR = settings.vector_store_dir
