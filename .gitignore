@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.myvenv/
+myvenv/
+
+# Build output
+backend/dist/
+frontend/.next/
+frontend/out/
+
+# Env files
+.env
+backend/.env
+python-ai/.env
+frontend/.env
+frontend/.env.local
+
+# Uploads & vector store data
+backend/uploads/*
+!backend/uploads/.gitkeep
+python-ai/vector_store/*
+!python-ai/vector_store/.gitkeep
+
+# Logs / OS
+*.log
+.DS_Store
